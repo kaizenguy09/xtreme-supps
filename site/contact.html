@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Xtreme Supps</title>
+    <meta name="description" content="Get in touch with Xtreme Supps. Questions about products, orders, or wholesale inquiries.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Xtreme Supps" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="products.html" class="btn btn-primary">Shop Now</a>
+            <button class="nav-toggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="container">
+            <h1>Get a Response Within 24 Hours. Guaranteed.</h1>
+            <p>Questions about your order, a product, or wholesale pricing? We're here.</p>
+        </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- FORM -->
+                <div class="contact-form-wrap">
+                    <h2>Ask Us Anything. We Reply Within 24 Hours.</h2>
+                    <form onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="">Select a topic</option>
+                                <option value="order">Order Question</option>
+                                <option value="product">Product Question</option>
+                                <option value="wholesale">Wholesale Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us what you need..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- INFO -->
+                <div class="contact-info">
+                    <h2>We're Based in Philly. We Reply Fast.</h2>
+                    <p>We respond to every message within 24 hours. If you have a question about a product, your order, or want to discuss wholesale pricing, reach out using the form or the details below.</p>
+
+                    <div class="contact-detail">
+                        <strong>Email</strong>
+                        <span>support@xtremesupps.com</span>
+                    </div>
+                    <div class="contact-detail">
+                        <strong>Based In</strong>
+                        <span>Philadelphia, PA</span>
+                    </div>
+                    <div class="contact-detail">
+                        <strong>Response Time</strong>
+                        <span>Within 24 hours, Monday through Friday</span>
+                    </div>
+                    <div class="contact-detail">
+                        <strong>Wholesale Inquiries</strong>
+                        <span>Interested in carrying Xtreme Supps? Select "Wholesale Inquiry" in the form and we'll get back to you with pricing and minimums.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EMAIL CAPTURE -->
+    <section class="email-capture section" id="email-capture">
+        <div class="container">
+            <h2 class="section-headline">Get 10% Off Your First Order</h2>
+            <p class="section-sub">Join 100,000 athletes already fueling with Xtreme Supps. Drop your email and get your discount code instantly.</p>
+            <form class="email-form" onsubmit="handleEmailSubmit(event)">
+                <input type="email" class="email-input" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Get My 10% Off</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Xtreme Supps" class="footer-logo">
+                    <p class="footer-tagline">Train Savage. Fuel Extreme.</p>
+                </div>
+                <nav class="footer-links">
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+            <p class="footer-copy">&copy; 2026 Xtreme Supps. All rights reserved. Philadelphia, PA.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

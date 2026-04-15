@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Xtreme Supps</title>
+    <meta name="description" content="Xtreme Supps was built in Philadelphia by Khaidan Garcia for athletes who refuse to settle for average results.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Xtreme Supps" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="products.html" class="btn btn-primary">Shop Now</a>
+            <button class="nav-toggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="container">
+            <h1>Built in Philly. Built for the 1%.</h1>
+            <p>The story behind Xtreme Supps and the athlete who built it.</p>
+        </div>
+    </div>
+
+    <!-- ABOUT STORY -->
+    <section class="section">
+        <div class="container">
+            <div class="about-content">
+                <p>Khaidan Garcia grew up in Philadelphia, a city that doesn't reward half-measures. You either go all the way or you go home. That mindset shaped everything about Xtreme Supps.</p>
+                <p>After years of training at an elite level and watching supplement brand after supplement brand disappear after week two, Khaidan had enough. The products on the market were designed for beginners chasing their first pump. Nobody was building for the athletes who had already broken through every wall and needed something that could actually keep up.</p>
+                <p>So he built it himself.</p>
+                <p>Xtreme Supps launched out of Philadelphia with four formulas and one mission: create supplements that match the intensity of athletes who operate at a completely different level. No filler. No underdosed blends. No products designed to look impressive on a shelf and do nothing in the gym.</p>
+                <p>100,000 athletes later, that mission hasn't changed. Every formula in the Xtreme Supps lineup is still built the same way it was from day one: for the athletes who refuse to settle, refuse to quit, and refuse to train like everyone else.</p>
+                <p>Train Savage. Fuel Extreme.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="section" style="background: var(--black-2); border-top: 1px solid rgba(41,82,204,0.15); border-bottom: 1px solid rgba(41,82,204,0.15);">
+        <div class="container">
+            <h2 class="section-headline">3 Things We Will Never Compromise On</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>No Fillers. Ever.</h3>
+                    <p>Every scoop is built to deliver results, not bulk up a container. If it isn't in the formula to perform a specific function, it isn't in the formula.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Built for Advanced Athletes Only</h3>
+                    <p>We don't chase the beginner market. Our products are engineered specifically for athletes who have already put in years of serious work and need a stack that can match their level.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Philly-Built Standards</h3>
+                    <p>Philadelphia doesn't do average. Neither do we. Every product that leaves under the Xtreme Supps name is held to the same standard: would a serious athlete who knows what they're doing actually trust this?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="email-capture section" id="email-capture">
+        <div class="container">
+            <h2 class="section-headline">Get 10% Off Your First Order</h2>
+            <p class="section-sub">Join 100,000 athletes already fueling with Xtreme Supps. Drop your email and get your discount code instantly.</p>
+            <form class="email-form" onsubmit="handleEmailSubmit(event)">
+                <input type="email" class="email-input" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Get My 10% Off</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Xtreme Supps" class="footer-logo">
+                    <p class="footer-tagline">Train Savage. Fuel Extreme.</p>
+                </div>
+                <nav class="footer-links">
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+            <p class="footer-copy">&copy; 2026 Xtreme Supps. All rights reserved. Philadelphia, PA.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
